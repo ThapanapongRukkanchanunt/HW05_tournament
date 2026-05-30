@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <defs>
+    <linearGradient id="d677161" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a7f0c1"/>
+      <stop offset="0.52" stop-color="#1d9f86"/>
+      <stop offset="1" stop-color="#10281f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="200" rx="26" fill="url(#d677161)"/>
+  <circle cx="108" cy="42" r="112" fill="#f9ffe8" opacity="0.28"/>
+  <circle cx="710" cy="168" r="150" fill="#ffffff" opacity="0.16"/>
+  <g transform="translate(428 -92) scale(0.72)">
+
+  <path d="M180 88 L234 138 L222 252 L138 252 L126 138 Z" fill="#10281f" opacity="0.94"/>
+  <path d="M126 272 L234 272 L268 410 L92 410 Z" fill="#10281f" opacity="0.9"/>
+  <path d="M82 114 L116 92 L282 390 L248 412 Z" fill="#f9ffe8" opacity="0.92"/>
+  <path d="M266 122 L296 152 L116 404 L86 374 Z" fill="#1d9f86" opacity="0.72"/>
+  <circle cx="158" cy="164" r="7" fill="#fff"/>
+  <circle cx="202" cy="164" r="7" fill="#fff"/>
+
+  </g>
+  <path d="M30 160 C160 112 300 138 430 160 C560 184 670 170 770 126" fill="none" stroke="#f9ffe8" stroke-width="20" opacity="0.42"/>
+  <path d="M38 184 C230 146 430 184 760 170" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.36"/>
+  <text x="44" y="116" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#ffffff" stroke="#10281f" stroke-width="5" paint-order="stroke">Joey Wheeler's Deck</text>
+</svg>

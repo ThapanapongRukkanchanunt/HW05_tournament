@@ -1,0 +1,1 @@
+Generated square anime-style SVG art for 176 unique cards and 4:1 deck banners for 10 decks from deck/decks.json. Monster card backgrounds use their deck theme color. Card assets contain artwork only, with no printed card names or stats.

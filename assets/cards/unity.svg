@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <defs>
+    <linearGradient id="g175346" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9ee7ff"/>
+      <stop offset="1" stop-color="#2458d8"/>
+    </linearGradient>
+    <radialGradient id="g175346r" cx="50%" cy="38%" r="66%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.45" stop-color="#9ee7ff" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#081d38" stop-opacity="0.98"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="360" rx="28" fill="#081d38"/>
+  <rect x="18" y="18" width="324" height="324" rx="24" fill="url(#g175346r)"/>
+  <circle cx="74" cy="82" r="86" fill="#ffffff" opacity="0.35"/>
+  <circle cx="292" cy="290" r="112" fill="#2458d8" opacity="0.28"/>
+  <path d="M30 310 C112 258 254 258 330 310" fill="none" stroke="#ffffff" stroke-width="16" opacity="0.42"/>
+  <g transform="translate(50 -18) scale(0.72)">
+
+  <circle cx="180" cy="250" r="112" fill="none" stroke="#ffffff" stroke-width="12" opacity="0.92"/>
+  <polygon points="251.6,177.4 278.7,275.7 207.1,348.3 108.4,322.6 81.3,224.3 152.9,151.7" fill="#2458d8" opacity="0.42"/>
+  <polygon points="127.2,198.2 213.0,183.8 253.2,260.9 192.3,323.0 114.4,284.2" fill="none" stroke="#081d38" stroke-width="12" opacity="0.86"/>
+  <path d="M96 156 C136 108 226 104 266 154" stroke="#ffffff" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M98 348 C144 398 226 398 264 348" stroke="#081d38" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+  </g>
+</svg>
